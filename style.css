@@ -635,3 +635,107 @@ textarea:focus {
         justify-content: center;
     }
 }
+
+
+/* =============================
+   HAMBURGER MENU BASE
+============================= */
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.hamburger span {
+    width: 26px;
+    height: 3px;
+    background: #0f172a;
+    transition: 0.3s ease;
+    border-radius: 3px;
+}
+
+/* Hamburger animation (X) */
+.hamburger.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+.hamburger.active span:nth-child(2) {
+    opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+/* =============================
+   MOBILE MENU PANEL
+============================= */
+
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 75%;
+    max-width: 280px;
+    height: 100vh;
+    background: white;
+    padding-top: 90px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding-left: 30px;
+    transform: translateX(100%);
+    transition: 0.35s ease;
+    z-index: 1000;
+}
+
+.mobile-menu a {
+    text-decoration: none;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #0f172a;
+}
+
+.mobile-menu.open {
+    transform: translateX(0%);
+}
+
+/* =============================
+   DARK OVERLAY
+============================= */
+
+.menu-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s ease;
+    z-index: 999;
+}
+
+.menu-overlay.show {
+    opacity: 1;
+    pointer-events: all;
+}
+
+/* =============================
+   SHOW HAMBURGER ON MOBILE
+============================= */
+
+@media (max-width: 768px) {
+
+    .hamburger {
+        display: flex;
+    }
+
+    .site-nav {
+        display: none; /* hide desktop nav on mobile */
+    }
+
+    .site-header-inner {
+        justify-content: space-between;
+        width: 100%;
+    }
+}

@@ -20,12 +20,29 @@
             <div class="brand-text">RGV Performance Physio</div>
         </div>
         <nav class="site-nav">
-            <a href="index.html" class="active">Home</a>
-            <a href="services.html">Services</a>
-            <a href="contact.html">Contact</a>
-        </nav>
+    <a href="index.html" class="active">Home</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<!-- Hamburger -->
+<div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
     </div>
 </header>
+<!-- Mobile Menu -->
+<div id="mobileMenu" class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<!-- Overlay -->
+<div id="menuOverlay" class="menu-overlay"></div>
 
 <main>
 
@@ -115,6 +132,32 @@ document.addEventListener("scroll", () => {
     document.querySelectorAll(".parallax").forEach(el => {
         el.style.setProperty("--parallax-y", scroll * -0.1 + "px");
     });
+});
+</script>
+<script>
+const hamburger = document.getElementById("hamburger");
+const mobileMenu = document.getElementById("mobileMenu");
+const menuOverlay = document.getElementById("menuOverlay");
+
+hamburger.addEventListener("click", () => {
+    hamburger.classList.toggle("active");
+    mobileMenu.classList.toggle("open");
+    menuOverlay.classList.toggle("show");
+    
+    // Scroll lock
+    if (mobileMenu.classList.contains("open")) {
+        document.body.style.overflow = "hidden";
+    } else {
+        document.body.style.overflow = "auto";
+    }
+});
+
+// Close menu when clicking overlay
+menuOverlay.addEventListener("click", () => {
+    hamburger.classList.remove("active");
+    mobileMenu.classList.remove("open");
+    menuOverlay.classList.remove("show");
+    document.body.style.overflow = "auto";
 });
 </script>
 
