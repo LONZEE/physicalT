@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | PUMP Performance & Recovery</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <div class="brand">
+            <div class="brand-mark"></div>
+            <div class="brand-text">PUMP PERFORMANCE</div>
+        </div>
+        <nav class="site-nav">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="section">
+        <div class="wrapper">
+            <div class="section-heading">
+                <h1 class="section-title">Let’s get you moving better.</h1>
+                <p class="section-subtitle">
+                    Share a bit about what you’re dealing with—your goals, your schedule,
+                    and any pain or limitations. We’ll follow up with next steps within
+                    one business day.
+                </p>
+            </div>
+
+            <div class="contact-layout">
+                <!-- Form -->
+                <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                    <!-- Replace this with your actual access key -->
+                    <input type="hidden" name="access_key" value="YOUR-WEB3FORMS-ACCESS-KEY">
+                    <input type="hidden" name="subject" value="New PUMP Performance Inquiry">
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="first_name">First name</label>
+                            <input type="text" id="first_name" name="first_name" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="last_name">Last name</label>
+                            <input type="text" id="last_name" name="last_name" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-field">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="goal">Primary goal</label>
+                            <input type="text" id="goal" name="primary_goal" placeholder="e.g. Get stronger, improve golf, reduce back pain">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-field">
+                            <label for="training_history">Training history</label>
+                            <input type="text" id="training_history" name="training_history" placeholder="Beginner / intermediate / advanced">
+                        </div>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="message">Tell us what’s going on</label>
+                        <textarea id="message" name="message" placeholder="Share injuries, current routine, schedule, or anything you want us to know." required></textarea>
+                    </div>
+
+                    <label class="checkbox">
+                        <input type="checkbox" name="terms" required>
+                        <span>I agree to be contacted by PUMP Performance &amp; Recovery about coaching or services.</span>
+                    </label>
+
+                    <button type="submit" class="btn btn-primary">Submit inquiry</button>
+
+                    <p style="font-size: 0.75rem; color: var(--color-muted); margin-top: 0.6rem;">
+                        By submitting, you agree to our communication and privacy terms.
+                    </p>
+                </form>
+
+                <!-- Side info -->
+                <aside class="contact-side">
+                    <h3>Location & contact</h3>
+
+                    <div class="contact-detail">
+                        <span>Phone</span>
+                        (555) 555-5555
+                    </div>
+
+                    <div class="contact-detail">
+                        <span>Email</span>
+                        hello@pumprecovery.com
+                    </div>
+
+                    <div class="contact-detail">
+                        <span>Hours</span>
+                        Mon–Fri: 6:00 AM – 7:00 PM<br>
+                        Sat: 8:00 AM – 1:00 PM
+                    </div>
+
+                    <div class="contact-detail">
+                        <span>Good fits for PUMP</span>
+                        • Golfers wanting more power & less pain<br>
+                        • Busy professionals who want structure<br>
+                        • Anyone ready to build strength the smart way
+                    </div>
+
+                    <div class="contact-detail">
+                        <span>Next step</span>
+                        Fill out the form and we’ll email or text you to schedule a quick
+                        call or first session.
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div>© <span id="year"></span> PUMP Performance & Recovery. All rights reserved.</div>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

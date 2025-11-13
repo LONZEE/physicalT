@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RGV Performance Physio | Move Better. Perform Stronger.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <div class="brand">
+            <div class="brand-mark"></div>
+            <div class="brand-text">RGV Performance Physio</div>
+        </div>
+        <nav class="site-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- ================= VIDEO HERO ================= -->
+    <section class="video-hero">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="assets/hero-video.mp4" type="video/mp4">
+        </video>
+
+        <div class="video-overlay"></div>
+
+        <div class="hero-content parallax" data-aos="fade-up" data-aos-duration="1200">
+            <h1>Move Better. Perform Stronger.</h1>
+            <p>Your journey toward strength, mobility, and real performance starts here.</p>
+
+            <div class="hero-actions">
+                <a href="contact.html" class="btn btn-primary">Book Your First Session</a>
+                <a href="services.html" class="btn btn-outline">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= SPACING AFTER VIDEO HERO ================= -->
+    <div style="height: 80px;"></div>
+
+
+    <!-- ================= SERVICES PREVIEW ================= -->
+    <section class="section" data-aos="fade-up" data-aos-duration="1200">
+        <div class="wrapper">
+
+            <div class="section-heading" data-aos="fade-right">
+                <h2 class="section-title">How we help you perform</h2>
+                <p class="section-subtitle">Training built around your real life.</p>
+            </div>
+
+            <div class="card-grid">
+                <article class="card" data-aos="zoom-in" data-aos-delay="100">
+                    <h3>Strength Coaching</h3>
+                    <p>Smart programming to build muscle & increase power.</p>
+                </article>
+
+                <article class="card" data-aos="zoom-in" data-aos-delay="200">
+                    <h3>Performance</h3>
+                    <p>Rotation, mobility, speed — all tailored to your swing.</p>
+                </article>
+
+                <article class="card" data-aos="zoom-in" data-aos-delay="300">
+                    <h3>Recovery Sessions</h3>
+                    <p>Move better, feel better, train pain-free.</p>
+                </article>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div>© <span id="year"></span> RGV Performance Physio. All rights reserved.</div>
+        <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+</footer>
+
+
+<!-- ================= SCRIPTS ================= -->
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init({
+    duration: 1000,
+    once: true,
+    easing: 'ease-out-quart'
+});
+
+// Parallax Effect
+document.addEventListener("scroll", () => {
+    const scroll = window.scrollY;
+    document.querySelectorAll(".parallax").forEach(el => {
+        el.style.setProperty("--parallax-y", scroll * -0.1 + "px");
+    });
+});
+</script>
+
+</body>
+</html>
